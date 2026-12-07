@@ -126,3 +126,6 @@
 
 # at International Ala-Too University.
 
+## Project Demonstration
+
+![REST API Demonstration](demo.png)
