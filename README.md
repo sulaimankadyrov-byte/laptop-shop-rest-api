@@ -1,14 +1,128 @@
-# Assignment 9 — Laptop Shop REST API
+# \# Laptop Shop — Spring Boot REST API
 
-Java 17+; Maven; Spring Boot 3.5.0. In-memory data, no database required.
+# 
 
-1. Extract ZIP. Open the folder containing pom.xml in IntelliJ IDEA.
-2. Select JDK 17 or 21; load Maven dependencies (internet required).
-3. Run DemoApp.java or `mvn spring-boot:run` from the project folder.
-4. Open http://localhost:8080/api/laptops in a browser.
-5. Import Laptop Shop.postman_collection.json into Postman. Run all 12 requests in order after a fresh application start. Or use requests.http in IntelliJ with HTTP Client support.
-6. Capture real screenshots: project tree, startup console, each of the 12 requests and responses. Add to your report.
+# \## About the Project
 
-Expected tests: 200, 200, 201, 200, 200, 200, 404, 400, 404, 404, 400, 400. After test 6 IDs should be 1, 2, 4, 5. Restart resets data. These are expected results, not verified HTTP execution results: Maven is unavailable in the preparation environment.
+# 
 
-The provided report used Spring Boot 4.1.2; this project deliberately uses 3.5.0 with spring-boot-starter-web. Malformed JSON and nonnumeric IDs use Spring's default error body, not necessarily the custom error field.
+# This is a university backend development project created
+
+# as part of my studies at International Ala-Too University.
+
+# 
+
+# The application provides a REST API for managing laptops
+
+# using Java and Spring Boot.
+
+# 
+
+# \## Technologies
+
+# 
+
+# \- Java
+
+# \- Spring Boot
+
+# \- REST API
+
+# \- Maven
+
+# \- JSON
+
+# \- Postman
+
+# \- Apache Tomcat
+
+# \- Git and GitHub
+
+# 
+
+# \## Features
+
+# 
+
+# \- Create new laptops
+
+# \- Retrieve laptop information
+
+# \- Update existing laptops
+
+# \- Delete laptops
+
+# \- JSON request and response handling
+
+# \- REST API testing using Postman
+
+# 
+
+# \## Project Architecture
+
+# 
+
+# \- Controller — handles HTTP requests
+
+# \- Service — manages application logic
+
+# \- Model — represents laptop objects
+
+# \- DemoApp — starts the Spring Boot application
+
+# 
+
+# \## How to Run
+
+# 
+
+# 1\. Clone the repository.
+
+# 2\. Open the project in IntelliJ IDEA.
+
+# 3\. Configure the Java SDK.
+
+# 4\. Load Maven dependencies.
+
+# 5\. Run DemoApp.java.
+
+# 6\. Open localhost:8080.
+
+# 7\. Use requests.http or the Postman collection
+
+# &#x20;  to test the API endpoints.
+
+# 
+
+# \## Skills Developed
+
+# 
+
+# \- Backend development
+
+# \- REST API development
+
+# \- CRUD operations
+
+# \- Spring Boot architecture
+
+# \- HTTP methods
+
+# \- JSON data handling
+
+# \- API testing
+
+# 
+
+# \## Author
+
+# 
+
+# Sulaiman Kadyrov
+
+# 
+
+# Second-year Cybersecurity and Ethical Hacking student
+
+# at International Ala-Too University.
+
