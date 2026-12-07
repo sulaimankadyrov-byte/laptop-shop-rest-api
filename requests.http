@@ -1,0 +1,70 @@
+### Test 1: expected 200
+GET http://localhost:8080/api/laptops
+
+### Test 2: expected 200
+GET http://localhost:8080/api/laptops/1
+
+### Test 3: expected 201
+POST http://localhost:8080/api/laptops
+Content-Type: application/json
+
+{
+  "name": "Dell XPS 13",
+  "category": "Ultrabook",
+  "price": 1400,
+  "quantity": 7
+}
+
+### Test 4: expected 200
+PUT http://localhost:8080/api/laptops/2
+Content-Type: application/json
+
+{
+  "name": "ThinkBook",
+  "category": "Office laptop",
+  "price": 750,
+  "quantity": 8
+}
+
+### Test 5: expected 200
+DELETE http://localhost:8080/api/laptops/3
+
+### Test 6: expected 200
+GET http://localhost:8080/api/laptops
+
+### Test 7: expected 404
+GET http://localhost:8080/api/laptops/999
+
+### Test 8: expected 400
+POST http://localhost:8080/api/laptops
+Content-Type: application/json
+
+{
+  "name": "",
+  "category": "Ultrabook",
+  "price": -100,
+  "quantity": 7
+}
+
+### Test 9: expected 404
+PUT http://localhost:8080/api/laptops/999
+Content-Type: application/json
+
+{
+  "name": "ThinkBook",
+  "category": "Office laptop",
+  "price": 750,
+  "quantity": 8
+}
+
+### Test 10: expected 404
+DELETE http://localhost:8080/api/laptops/999
+
+### Test 11: expected 400
+GET http://localhost:8080/api/laptops/abc
+
+### Test 12: expected 400
+POST http://localhost:8080/api/laptops
+Content-Type: application/json
+
+{"name":

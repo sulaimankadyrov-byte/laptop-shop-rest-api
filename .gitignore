@@ -1,0 +1,9 @@
+.idea/
+target/
+out/
+*.iml
+*.class
+*.log
+.env
+.env.*
+http-client.private.env.json
